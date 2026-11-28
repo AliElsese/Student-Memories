@@ -21,7 +21,7 @@ export const en = {
   personalityEmojiLabel: "Your Personality Emoji",
   personalityEmojiHint: "This emoji will appear in the center of your printed QR code and on your card!",
   groupCodeLabel: "Batch / Group Code",
-  groupCodePlaceholder: "e.g. FRONT-475, FRONT-474, or FRONT-473",
+  groupCodePlaceholder: "e.g. FRONT-474 or FRONT-473",
   groupCodeHint: "Allowed batch codes: FRONT-475, FRONT-474, FRONT-473, FRONT-469, or FRONT-468",
   startDateLabel: "Course Start Date",
   endDateLabel: "Course End Date",

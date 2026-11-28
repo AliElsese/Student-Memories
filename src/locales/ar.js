@@ -21,7 +21,7 @@ export const ar = {
   personalityEmojiLabel: "إيموجي شخصيتك المميز",
   personalityEmojiHint: "سيظهر هذا الإيموجي في منتصف رمز الـ QR المطبوع وعلى بطاقتك التذكارية!",
   groupCodeLabel: "رمز الدفعة / الكود الخاص بالمجموعة",
-  groupCodePlaceholder: "مثال: FRONT-475 أو FRONT-474 أو FRONT-473",
+  groupCodePlaceholder: "مثال: FRONT-474 أو FRONT-473",
   groupCodeHint: "أكواد الدفعات المعتمدة: FRONT-475, FRONT-474, FRONT-473, FRONT-469, FRONT-468",
   startDateLabel: "تاريخ بداية الدورة",
   endDateLabel: "تاريخ التخرج / نهاية الدورة",
