@@ -1,6 +1,6 @@
 import { supabase, isSupabaseConfigured } from './supabaseClient.js';
 
-export const ALLOWED_GROUP_CODES = ['FRONT-469', 'FRONT-468', 'FRONT-475'];
+export const ALLOWED_GROUP_CODES = ['FRONT-469', 'FRONT-468', 'FRONT-475', 'FRONT-473', 'FRONT-474'];
 
 const DEFAULT_MOCK_GROUPS = [
   {
@@ -20,6 +20,18 @@ const DEFAULT_MOCK_GROUPS = [
     name: 'Front-End Development Cohort 475',
     group_code: 'FRONT-475',
     created_at: '2026-02-01T00:00:00Z',
+  },
+  {
+    id: 'grp-front-473',
+    name: 'Front-End Development Cohort 473',
+    group_code: 'FRONT-473',
+    created_at: '2026-02-15T00:00:00Z',
+  },
+  {
+    id: 'grp-front-474',
+    name: 'Front-End Development Cohort 474',
+    group_code: 'FRONT-474',
+    created_at: '2026-02-20T00:00:00Z',
   },
 ];
 
