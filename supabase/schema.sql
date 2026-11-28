@@ -112,6 +112,12 @@ CREATE POLICY "Allow public read access to groups"
     TO anon, authenticated
     USING (true);
 
+DROP POLICY IF EXISTS "Allow public insert to groups" ON public.groups;
+CREATE POLICY "Allow public insert to groups"
+    ON public.groups FOR INSERT
+    TO anon, authenticated
+    WITH CHECK (true);
+
 DROP POLICY IF EXISTS "Allow public read access to students" ON public.students;
 CREATE POLICY "Allow public read access to students"
     ON public.students FOR SELECT
